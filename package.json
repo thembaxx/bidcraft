@@ -18,8 +18,8 @@
     "format:check": "oxfmt --check ."
   },
   "dependencies": {
-    "@google/genai": "^3.8.0",
-    "@hookform/resolvers": "^7.0.12",
+    "@google/genai": "^3.9.0",
+    "@hookform/resolvers": "^7.0.13",
     "@phosphor-icons/react": "^2.1.10",
     "@types/three": "^0.187.0",
     "autoprefixer": "^10.7.1",
@@ -37,13 +37,13 @@
   },
   "devDependencies": {
     "@next/eslint-plugin-next": "16.5.1",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "firebase-tools": "^15.38.1",
+    "firebase-tools": "^15.39.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "tailwindcss": "4.3.5",
